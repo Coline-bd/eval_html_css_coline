@@ -1,0 +1,282 @@
+:root {
+    --colorbg: #f0f0f0;
+    --colortext:#333333;
+    --colorlink: #3b82f6;
+    --colorbtn:#e0e0e0;
+    --colorstyle:#facc15;
+}
+
+body{/*Initialisation des marges et polices*/
+    background-color: var(--colorbg);
+    padding: 0;
+    margin: 0;
+    color: var(--colortext);
+    font-family: "open sans", sans-serif;
+    font-size: 1rem;
+}
+
+/* Header --------------------------------------------------- */
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-family: "Montserrat", sans-serif;
+}
+
+.logo img{
+    width: 4rem;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 4rem;
+    border-bottom: var(--colorlink) solid 2px;
+}
+
+header nav ul{
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    justify-content: center;
+}
+
+header nav a{
+    padding: 1rem;
+    font-weight: 600;
+    transition: 0.1s linear;
+}
+header nav a:hover{
+    border-bottom: solid 2px var(--colorlink);
+    color: var(--colorlink);
+}
+
+
+/* Main------------------------------------------------------ */
+a{
+    text-decoration: none;
+    color: var(--colortext);
+}
+
+section{
+    margin: 5rem 3rem;
+}
+
+h1{
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-size: 2rem;
+}
+
+h2,h3,h4{
+    font-family: "Nunito sans", sans-serif;
+    font-size: 1.5rem;
+}
+
+h2{
+    border-bottom: solid var(--colortext) 2px;
+}
+
+/* Section introduction----------------- */
+section:nth-of-type(1){
+    text-align: center;
+}
+
+
+/* Section pourquoi -------------------------------------------*/
+#pourquoi{/*Disposition de la section en grid 2 colonnes*/
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 2rem;
+}
+
+#pourquoi h2{
+    grid-column: 1/span 2;
+}
+
+#pourquoi article{/*Placement des éléments en flex*/
+    padding: 2rem;
+    border: solid var(--colortext) 2px ;
+    border-radius: 10px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.1s linear;
+}
+
+#pourquoi article:hover{
+    transform: translateY(-5px);
+    border: solid var(--colorstyle) 2px ;
+}
+
+#pourquoi article p{
+    margin: 0;
+}
+
+/* Section balises--------------------------- */
+#balises li{
+    padding: 1rem 0;
+}
+
+pre{/*enlève la marge du <pre> et le rend responsive*/
+    white-space: normal;
+}
+
+/* Section tips--------------------------- */
+
+
+#tips ul{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto auto;
+    gap: 2rem;
+    margin: 2rem;
+}
+
+
+/* Section contact--------------------------- */
+#contact{
+    display: flex;
+    flex-direction: column;
+}
+
+/*Disposition du formulaire en grid 2 colonnes*/
+form{
+    align-self: center;
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: flex-start;
+    gap: 1rem;
+    background-color: var(--colorbtn);
+    border-radius: 10px;
+    padding: 1rem;
+}
+
+/*Titre du formulaire au centre sur une seule colonne*/
+form h3{
+    grid-column: 1/span 2;
+    text-align: center;
+}
+
+.checkbox{
+    grid-column: 1/span 2;
+}
+button{
+    width: 5rem;
+    margin: 0 2rem;
+    border: solid 1px var(--colortext);
+    border-radius: 5px;
+}
+
+button:hover{
+    background-color: var(--colorlink);
+    color: var(--colorbtn);
+    
+}
+.boutons{
+    grid-column: 1/span 2;
+    justify-self: center;
+}
+
+input:focus, textarea:focus{
+    outline: solid 2px var(--colorstyle);
+}
+
+/* Footer--------------------------------- */
+footer{
+    padding: 1rem 4rem;
+    border-top: var(--colorlink) solid 2px;
+    display: flex;
+    /* justify-content: space-between; */
+    align-items: center;
+}
+/* espacement dans le footer */
+footer nav{
+    flex: 2 1;
+}
+footer .logos{
+    flex: 1 2;
+
+}
+
+.reseaux{
+    display: flex;
+    gap: 1.5rem;
+    padding: 1rem 5rem;
+}
+
+
+.reseaux img{
+    width: 2.5rem;
+}
+
+footer a{
+    text-decoration: underline;
+}
+
+/* Disposition des liens du footer en 2 colonnes */
+footer ul{
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto auto;
+}
+
+/* Responsive ---------------------*/
+
+/* Pour les tablettes et petits écrans */
+@media screen and (max-width:1024px){
+    header{/*Disposition du header en colonne*/
+        flex-direction: column ;
+        align-items: center;
+        padding: 0.5rem 1rem;
+        text-align: center;
+    }
+    footer{
+        padding: 0.5rem 1rem;
+    }
+}
+
+
+/* Pour les mobiles */
+@media screen and (max-width:576px){
+    
+    header nav ul{ /*Disposition de la navigation en colonne*/
+    flex-direction: column ;
+    justify-self: center;
+    gap: 0.5rem;
+}
+    section{/*réduction des marges et polices*/
+        margin: 1rem 1rem;
+    }
+
+    h1{/*réduction des marges et polices*/
+        font-size: 1.7rem;
+    }
+
+    
+    
+    #pourquoi{/*Passage des grid en une seule colonne*/
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(5,auto);
+        gap: 1rem;
+    }
+
+    #pourquoi h2{
+        grid-column: 1;
+    }
+
+    #tips ul{/*Passage des grid en une seule colonne*/
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin: 0;
+    }
+    
+    footer ul{/*Passage des grid en une seule colonne*/
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(6,auto);
+    }
+}
+

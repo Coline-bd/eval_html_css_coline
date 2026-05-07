@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Guide d'introduction au HTML/CSS | Digital Student</title>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="./images/logo.png" alt="Logo Digital Student">
+            <span>Digital Student</span>
+        </div>
+        <nav aria-label="Navigation principale">
+            <ul>
+                <li><a href="./index.html">Accueil</a></li>
+                <li><a href="#pourquoi">Pourquoi</a></li>
+                <li><a href="#balises">Balises</a></li>
+                <li><a href="#tips">Tips</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Le guide HTML/CSS pour les débutants</h1>
+        <section>
+            <h2>Introduction</h2>
+            <p>Bienvenue sur le guide d'introduction au HTML et CSS proposé par Digital Student. Ce site a pour objectif de présenter les fondamentaux du HTML et CSS pour les débutants.
+            <br/>
+            Ce guide va vous permettre de comprendre pourquoi il est utile d'apprendre le HTML/CSS, comment structurer correctement votre code avec les balises appropriées et connaître les bonnes pratiques à mettre en place.</p>
+        </section>
+        <section id="pourquoi">
+            <h2>Pourquoi apprendre le HTML/CSS ?</h2>
+            <article>
+                <p>Le HTML est le langage de balisage qui permet de structurer le contenu de la page web.</p>
+            </article>
+            <article>
+                <p>Le CSS permet de styliser les éléments de la page web pour la rendre attrayante.</p>
+            </article>
+            <article>
+                <p>L'association du HTML et du CSS permet de créer l'interface visuelle de la page web.</p>
+            </article>
+            <article>
+                <p>L'apprentissage HTML/CSS est donc indenspensable pour démarrer la création d'une page web et permettra de mieux appréhender l'apprentissage d'autres langage de programmation.</p>
+            </article>
+        </section>
+        <section id="balises">
+            <h2>Les balises</h2>
+            <p>Les balises permettent de structurer le contenu de la page web. Il existe plusieurs types de balises différentes à utiliser par rapport à la fonctio du contenu. Voici quelques exemples de balises et leur fonction : </p>
+            <ul>
+                <li><strong>balise h1 :</strong> Définit le titre le plus important de la page. Il ne peut y avoir qu'une seule balise h1 sur une page. Exemple :
+                <pre><code>
+                    &lt;h1&gt; titre 1 &lt;/h1&gt;
+                </code></pre></li>
+                <li><strong>balises h2,h3,h4,h5,h6 :</strong> Définient les titres par importance hiérarchique du titre. Exemple :
+                    <pre><code> 
+                        &lt;h2&gt; titre 2 &lt;/h2&gt;
+                        &lt;h3&gt; titre 3 &lt;/h3&gt;
+                        &lt;h4&gt; titre 4 &lt;/h4&gt;
+                    </code></pre>
+                </li>
+                <li><strong>balise p :</strong> Ecrire un paragraphe de texte. Exemple :
+                    <pre><code>
+                        &lt;p&gt; parapgraphe de texte &lt;/p&gt;
+                    </code></pre>
+                </li>
+                <li><strong>balise a :</strong> balise d'ancrage avec son attribut href, crée un hyperlien vers des pages web, des fichiers, des adresses e-mail, des emplacements dans la même page ou toute autre ressource accessible par une URL. Exemple :
+                    <pre><code>
+                        &lt;a href="./accueil.html"&gt; Accueil  &lt;/a&gt;
+                    </code></pre>
+                </li>
+                <li><strong>balise img :</strong> permet d'intégrer une image dans un document.L'attribut src contient le chemin vers l'image à intégrer. L'attribut alt contient un texte de remplacement pour l'image. Exemple :
+                    <pre><code>
+                        &lt;img src="./images/chien.png" alt="chien"&gt;
+                    </code></pre>
+                </li>
+                <li><strong>balises ul et li :</strong> la balise ul sert à représenter une liste d'éléments sans ordre particulier. Chaque élément de la liste doit être compris dans une balise li. Exemple :
+                    <pre><code>
+                        &lt;ul&gt;
+                            &lt;li&gt;Accueil&lt;/li&gt;
+                            &lt;li&gt;Pourquoi&lt;/li&gt;
+                            &lt;li&gt;Balises&lt;/li&gt;
+                            &lt;li&gt;Contact&lt;/li&gt;
+                        &lt;/ul&gt;
+                    </code></pre>
+                </li>
+            </ul>
+        </section>
+        <section id="tips">
+            <h2>Bonnes pratiques</h2>
+            <p>Voici quelques règles de bonnes pratiques  pour un code HTML/CSS bien structuré, lisible et optimisé.</p>
+            <ul>
+                <li>Utliser les balises adéquates comme header, main, section, nav... pour bien structurer les éléments par fonction.</li>
+                <li>Faire attention à indenter correctement son code pour une meilleure lisibilité.</li>
+                <li>Mettre des commentaires si nécessaire pour que le code soit compréhensible par tout le monde.</li>
+                <li>Utiliser des noms de classe cohérents et parlant.</li>
+                <li>Ne pas utiliser plus de balises que nécessaire pour ne pas alourdrir le code.</li>
+                <li>Ne pas utiliser plus que classes que nécessaire, utiliser des pseudos classes.</li>
+            </ul>
+        </section>
+        <section id="contact">
+            <h2>Contact</h2>
+            <form action="#.php" method="post">
+                <h3>Vous avez une question ?</h3>
+            
+                    <label class="margelabel" for="prenom">Prénom :</label>
+                    <input type="text" placeholder="Prénom" id="prenom" name="prenom" min="2" max="30">
+                
+                    <label for="email" class="margelabel">E-mail :</label>
+                    <input placeholder="monMail@FAI.com" required type="email" name="email" id="email" required>
+                
+                    <label for="message" class="margelabel">Votre message :</label>
+                    <textarea cols="50" rows="10" name="message" id="message" placeholder="Ecrivez votre message ici" required maxlength="200"></textarea>
+                <div class="checkbox" >
+                    <input type="checkbox" name="newsletter" id="newsletter" checked>
+                    <label for="newsletter">Recevoir les newsletters</label>
+                </div>
+                <div class="boutons">
+                    <button type="submit" value="envoyer">Envoyer</button>
+                    <button type="reset" value="effacer">Effacer</button>
+                </div>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <div class="logos">
+            <div class="logo">
+                <img src="./images/logo.png" alt="Logo Digital Student">
+                <span>Digital Student</span>
+            </div>
+            <div class="reseaux">
+                <a href="#"><img src="./images/twitter.png" alt="twitter"></a> 
+                <a href="#"><img src="./images/instagram.png" alt="instagram"></a> 
+            </div>
+        </div>
+        <nav aria-label="Navigation footer">
+            <ul>
+                <li><a href="./index.html">Accueil</a></li>
+                <li><a href="#pourquoi">Pourquoi</a></li>
+                <li><a href="#balises">Balises</a></li>
+                <li><a href="#tips">Tips</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#">Mentions légales</a></li>
+            </ul>
+
+        </nav>
+    </footer>
+</body>
+</html>
